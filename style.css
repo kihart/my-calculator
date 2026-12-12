@@ -1,0 +1,89 @@
+
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style the webpage */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #151522;
+    font-family: Arial, sans-serif;
+}
+
+/* Calculator container */
+.calculator {
+    width: 320px;
+    padding: 20px;
+    background-color: #242438;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Calculator display */
+.display input {
+    width: 100%;
+    height: 75px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background-color: #151522;
+    color: white;
+    font-size: 30px;
+    text-align: right;
+}
+
+/* Buttons container */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Individual buttons */
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    background-color: #35354d;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover {
+    background-color: #555575;
+}
+
+/* Special operator buttons */
+button:nth-child(4n) {
+    background-color: #8055d9;
+}
+
+button:nth-child(4n):hover {
+    background-color: #986fe9;
+}
+
+/* Clear and delete buttons */
+button:nth-child(1),
+button:nth-child(2) {
+    background-color: #b64b68;
+}
+
+/* Equals button */
+button:last-child {
+    background-color: #26a69a;
+}
+
+button:last-child:hover {
+    background-color: #35c4b5;
+}
